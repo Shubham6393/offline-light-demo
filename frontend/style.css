@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+.dashboard {
+    width: 100%;
+    min-height: 100vh;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+.connection {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.connection span {
+    background: #263449;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.light-card {
+    max-width: 430px;
+    margin: auto;
+    padding: 30px;
+    background: #1e293b;
+    border-radius: 20px;
+}
+
+.light-card h2 {
+    margin-bottom: 20px;
+}
+
+.light-card img {
+    width: 230px;
+    height: 230px;
+    object-fit: contain;
+}
+
+#lightStatus {
+    font-size: 28px;
+    color: #94a3b8;
+    margin-top: 15px;
+}
+
+#message {
+    color: #94a3b8;
+    margin: 15px 0 25px;
+}
+
+button {
+    width: 200px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #16a34a;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button.off {
+    background: #dc2626;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+footer {
+    margin-top: 35px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 25px;
+}

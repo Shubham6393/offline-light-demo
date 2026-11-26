@@ -1,0 +1,26 @@
+{
+  "name": "offline-light-demo",
+  "version": "1.0.0",
+  "description": "Offline Smart Light Control Demo",
+  "main": "main.js",
+  "scripts": {
+    "server": "node backend/server.js",
+    "desktop": "wait-on tcp:3001 && electron .",
+    "start": "concurrently -k \"npm:server\" \"npm:desktop\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7",
+    "electron": "^45.5.0",
+    "wait-on": "^9.5.1"
+  }
+}

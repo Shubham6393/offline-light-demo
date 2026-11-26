@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Light Control</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <header>
+            <h1>Smart Light Control</h1>
+            <p>Offline Desktop Application</p>
+        </header>
+
+        <div class="connection">
+            <span id="backendStatus">Checking backend...</span>
+            <span id="databaseStatus">Checking database...</span>
+        </div>
+
+        <div class="light-card">
+
+            <h2>Living Room Light</h2>
+
+            <img
+                id="lightImage"
+                src="images/light-off.svg"
+                alt="Light Bulb"
+            >
+
+            <h2 id="lightStatus">OFF</h2>
+
+            <p id="message">Light is currently switched OFF</p>
+
+            <button id="toggleButton" disabled>
+                LOADING...
+            </button>
+
+        </div>
+
+        <footer>
+            <p>Smart Light Demo | Local PostgreSQL Database</p>
+            <p id="appVersion"></p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
