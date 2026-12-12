@@ -4,9 +4,9 @@
   "description": "Offline Smart Light Control Demo",
   "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "server": "node backend/server.js",
-    "desktop": "wait-on tcp:3001 && electron .",
-    "start": "concurrently -k \"npm:server\" \"npm:desktop\""
+    "dist": "electron-builder --win nsis"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +21,33 @@
   "devDependencies": {
     "concurrently": "^10.0.7",
     "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
     "wait-on": "^9.5.1"
+  },
+  "build": {
+    "appId": "com.demo.smartlight",
+    "productName": "Smart Light Control",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "backend/**/*",
+      "!backend/.env",
+      "frontend/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
   }
 }
