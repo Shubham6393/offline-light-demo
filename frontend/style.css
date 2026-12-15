@@ -75,7 +75,7 @@ button {
     padding: 15px;
     border: none;
     border-radius: 10px;
-    background: #16a34a;
+    background: #1632a3;
     color: white;
     font-size: 17px;
     font-weight: bold;
@@ -83,7 +83,7 @@ button {
 }
 
 button.off {
-    background: #dc2626;
+    background: #dcb226;
 }
 
 button:disabled {
